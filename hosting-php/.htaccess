@@ -1,0 +1,19 @@
+Options -Indexes
+RewriteEngine On
+
+# Forward Authorization header to PHP (Apache / LiteSpeed shared hosting)
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [e=HTTP_AUTHORIZATION:%1]
+
+# Route all /api/* requests to PHP REST API
+RewriteCond %{REQUEST_URI} ^/api(/.*)?$
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^api(/.*)?$ api/index.php [QSA,L]
+
+# Serve existing static files directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# SPA fallback for React Router
+RewriteRule ^ index.html [L]
