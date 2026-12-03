@@ -32,10 +32,7 @@ AgroVerse allows customers to reserve demarcated portions of real agricultural f
 |---|---|
 | `frontend/` | React 19 + Vite 8 + Tailwind CSS v4 + Phaser.js 2.5D Virtual Farm + Framer Motion + Leaflet Maps + Recharts |
 | `backend/` | Modular monolithic Node.js + Express 5 + Socket.IO + MySQL/MariaDB REST API (`31`-table schema, migrations, seeds, integration tests) |
-| `hosting-php/` | PHP 8.3 + PDO MariaDB REST API parity build for shared hosting deployment |
 | `documentation/` | Full API reference (`API.md`), database schema guide (`DATABASE.md`), and setup guide (`SETUP.md`) |
-| `presentation/` | 12-slide startup pitch presentation deck (`.pptx` with speaker notes & `.pdf`) |
-| `pitch-video/` | 3-minute 1080p pitch video production pipeline (HTML5/CSS/JS stage, synced English `.srt` subtitles, TTS & audio scripts) |
 
 ---
 

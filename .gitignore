@@ -8,17 +8,14 @@
 hosting-php/api/config.php
 hosting-php/api/setup_once.php
 
+# Local-only hosting, video, and presentation folders (excluded from GitHub)
+hosting-php/
+pitch-video/
+presentation/
+
 # Build artifacts
 frontend/dist/
 frontend/dist-hosting/
-
-# Large rendered media & temporary preview/audio artifacts (>100 MB GitHub limit)
-pitch-video/output/*.mp4
-pitch-video/output/previews/
-pitch-video/output/verify*/
-pitch-video/assets/audio/*.wav
-pitch-video/assets/audio/*.mp3
-presentation/slide_previews/
 
 # OS / Editor / Logs
 .DS_Store
